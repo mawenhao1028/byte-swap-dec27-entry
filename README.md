@@ -1,0 +1,1 @@
+Byte Golf: swap every adjacent pair on each line
